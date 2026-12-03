@@ -40,6 +40,7 @@ last_updated: 2026-05-08
 | Suse | Tasche | Weihnachten | - | ✅ bestellt |
 | Martin | Tattoo | - | - | 📋 kaufen |
 | Mama | Lügen über meine Mutter (Buch) | - | - | 📋 kaufen |
+| Papa | Max Goldt – Aber (Buch) | - | - | 📋 kaufen |
 | Martin | Rücklicht | Weihnachten | - | 📋 kaufen |
 | Hannes | Messer | Weihnachten | - | 📋 kaufen |
 | - | Fotobuch Peru Ecuador | - | - | 📋 kaufen |
