@@ -11,3 +11,5 @@
 - [ ] 11-Fach-Kette (für Fahrrad mit 11 Ritzeln)
 - [ ] Continental Grand Prix 1000 Fahrradreifen, 2x
 - [ ] Lenkerband Rennrad: 1x tuerkis (Suse), 2x schwarz (Felix)
+- [ ] Fahrradgriffe MTB (Felix)
+- [ ] Fahrrad-Folie (Rahmenschutz?)
