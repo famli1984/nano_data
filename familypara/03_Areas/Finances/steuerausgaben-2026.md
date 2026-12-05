@@ -84,7 +84,7 @@ managed_by: Steuerberater-Agent
 
 | Datum | Beschreibung | Betrag € | Beleg |
 |-------|-------------|---------|-------|
-| _(eintragen)_ | | | ☐ |
+| 2026-12 | Prüfung Ernährungsmedizin | 300,00 | ☐ |
 
 ---
 
