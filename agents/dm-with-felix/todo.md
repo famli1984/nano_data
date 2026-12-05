@@ -13,3 +13,4 @@
 - [ ] Lenkerband Rennrad: 1x tuerkis (Suse), 2x schwarz (Felix)
 - [ ] Fahrradgriffe MTB (Felix)
 - [ ] Fahrrad-Folie (Rahmenschutz?)
+- [ ] MTB Pedale (Felix)
