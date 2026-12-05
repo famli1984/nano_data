@@ -7,3 +7,6 @@
 ## Einkaufsliste Fahrrad
 - [ ] Bremsscheibe (Felix)
 - [ ] Hinterradfelge MTB Fully (Felix)
+- [ ] 13-Fach-Kette (für Fahrrad mit 13 Ritzeln)
+- [ ] 11-Fach-Kette (für Fahrrad mit 11 Ritzeln)
+- [ ] Continental Grand Prix 1000 Fahrradreifen, 2x
