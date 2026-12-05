@@ -10,3 +10,4 @@
 - [ ] 13-Fach-Kette (für Fahrrad mit 13 Ritzeln)
 - [ ] 11-Fach-Kette (für Fahrrad mit 11 Ritzeln)
 - [ ] Continental Grand Prix 1000 Fahrradreifen, 2x
+- [ ] Lenkerband Rennrad: 1x tuerkis (Suse), 2x schwarz (Felix)
