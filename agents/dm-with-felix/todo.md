@@ -1,6 +1,7 @@
 # To-Do Liste
 
 - [ ] Pedale MTB reparieren
+- [ ] Bremsbeläge vorab checken
 - [ ] Biodiversität Schnitzeljagd – Bewusstsein bei Kindern schaffen (Lehrer & privat)
 - [ ] Bäume auf Videos erkennen und Vorschlag für neue Bäume
 
