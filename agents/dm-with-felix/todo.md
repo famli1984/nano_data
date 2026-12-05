@@ -14,5 +14,6 @@
 - [ ] Fahrradgriffe MTB (Felix)
 - [ ] Fahrrad-Folie (Rahmenschutz?)
 - [ ] MTB Pedale (Felix)
-- [ ] Rennrad: Dreifach-Kassette oder -Kurbel? (klären)
+- [ ] Rennrad: "Dreifach-Kope" (unklar - was meinst du?)
 - [ ] Rennrad: Kette
+- [ ] Rennrad: 8-Fach-Kassette
