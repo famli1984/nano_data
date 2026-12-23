@@ -7,7 +7,11 @@ last_updated: 2026-04-25
 
 ## Lebensmittel
 
-- [ ] _(ergänzen)_
+- [ ] Butter
+- [ ] Jogurt
+- [ ] Karotten
+- [ ] Kartoffeln (mehlig kochend)
+- [ ] Knete
 
 ## Haushalt
 
