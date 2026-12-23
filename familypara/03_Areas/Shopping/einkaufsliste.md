@@ -12,6 +12,10 @@ last_updated: 2026-04-25
 - [ ] Karotten
 - [ ] Kartoffeln (mehlig kochend)
 - [ ] Knete
+- [ ] Cherrytomaten (Dose, 800g)
+- [ ] Auberginen (2 große)
+- [ ] Mutti Tomatensauce (2 Dosen)
+- [ ] Schalotten
 
 ## Haushalt
 
