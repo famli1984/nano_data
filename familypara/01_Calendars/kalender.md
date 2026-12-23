@@ -1,6 +1,6 @@
 ---
 tags: [calendar, family, overview]
-updated: 2026-12-23 00:30
+updated: 2026-12-23 01:30
 calendar_source: posteo
 person: Familie
 type: calendar
@@ -9,7 +9,7 @@ sync_days_ahead: 30
 
 # 📅 Familienkalender – Übersicht
 
-> Automatisch synchronisiert am 23.12.2026 um 00:30 Uhr  
+> Automatisch synchronisiert am 23.12.2026 um 01:30 Uhr  
 > Zeigt Ereignisse der nächsten 30 Tage.
 
 ## 👤 Andi
@@ -278,4 +278,7 @@ _Keine Termine._
 
 ### Thursday, 17. December 2026
 - **17:00–20:00** – S - JF + Weihnachtsmarkt R1
+
+### Friday, 22. January 2027
+- **Ganztag** – A - Julian Skifahren
 
