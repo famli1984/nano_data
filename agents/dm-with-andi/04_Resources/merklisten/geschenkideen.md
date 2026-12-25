@@ -14,7 +14,7 @@ last_updated: 2026-12-25
 | Rosa | Birkenstock | Weihnachten | - | 📋 kaufen |
 | Suse | Fotobuch | Weihnachten | - | 📋 kaufen |
 | Martin | Tattoo | - | - | 📋 kaufen |
-| - | Außenpool | - | - | 📋 kaufen |
+| - | Außenpool | - | - | ✅ erledigt |
 | - | Fotobuch Peru Ecuador | - | - | 📋 kaufen |
 | - | Heidelberg Brett | - | - | 📋 kaufen |
 | - | Bellz | - | - | 📋 kaufen |
