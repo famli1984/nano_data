@@ -1,0 +1,11 @@
+---
+tags: [resources, projekte, ideen]
+last_updated: 2026-12-29
+---
+
+# Projektideen
+
+| Projekt | Status | Notizen |
+|---------|--------|---------|
+| Lötkolben | 📋 kaufen/starten | - |
+| 3D Drucker | 📋 kaufen/starten | - |
