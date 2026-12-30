@@ -11,3 +11,4 @@ last_updated: 2026-12-29
 | 3D Drucker | 📋 kaufen/starten | - |
 | Lasercutter | 📋 kaufen/starten | - |
 | Brushograph | 📋 kaufen/starten | - |
+| Rubik's Cube lernen | 📋 starten | - |
