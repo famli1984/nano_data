@@ -10,3 +10,4 @@ last_updated: 2026-12-29
 | Lötkolben | 📋 kaufen/starten | - |
 | 3D Drucker | 📋 kaufen/starten | - |
 | Lasercutter | 📋 kaufen/starten | - |
+| Brushograph | 📋 kaufen/starten | - |
