@@ -12,3 +12,4 @@ last_updated: 2026-12-29
 | Lasercutter | 📋 kaufen/starten | - |
 | Brushograph | 📋 kaufen/starten | - |
 | Rubik's Cube lernen | 📋 starten | - |
+| Entkalkungsanlage | 📋 kaufen/starten | - |
