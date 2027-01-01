@@ -1,6 +1,6 @@
 ---
 tags: [calendar, felix]
-updated: 2027-01-01 06:30
+updated: 2027-01-01 07:00
 calendar_source: posteo
 person: Felix
 type: calendar
@@ -9,7 +9,7 @@ sync_days_ahead: 30
 
 # 📅 Kalender – Felix
 
-> Automatisch synchronisiert am 01.01.2027 um 06:30 Uhr  
+> Automatisch synchronisiert am 01.01.2027 um 07:00 Uhr  
 > Zeigt Ereignisse der nächsten 30 Tage.
 
 ## Monday, 27. April 2026
