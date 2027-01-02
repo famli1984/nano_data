@@ -1,6 +1,6 @@
 ---
 tags: [calendar, family, overview]
-updated: 2027-01-02 19:30
+updated: 2027-01-02 20:00
 calendar_source: posteo
 person: Familie
 type: calendar
@@ -9,7 +9,7 @@ sync_days_ahead: 30
 
 # 📅 Familienkalender – Übersicht
 
-> Automatisch synchronisiert am 02.01.2027 um 19:30 Uhr  
+> Automatisch synchronisiert am 02.01.2027 um 20:00 Uhr  
 > Zeigt Ereignisse der nächsten 30 Tage.
 
 ## 👤 Andi
