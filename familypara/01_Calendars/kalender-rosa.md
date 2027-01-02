@@ -1,6 +1,6 @@
 ---
 tags: [calendar, rosa]
-updated: 2027-01-02 00:30
+updated: 2027-01-02 01:00
 calendar_source: posteo
 person: Rosa
 type: calendar
@@ -9,7 +9,7 @@ sync_days_ahead: 30
 
 # 📅 Kalender – Rosa
 
-> Automatisch synchronisiert am 02.01.2027 um 00:30 Uhr  
+> Automatisch synchronisiert am 02.01.2027 um 01:00 Uhr  
 > Zeigt Ereignisse der nächsten 30 Tage.
 
 ## Monday, 27. April 2026
