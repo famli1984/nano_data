@@ -1,6 +1,6 @@
 ---
 tags: [tasks, familie]
-updated: 2027-01-02 18:00
+updated: 2027-01-02 18:30
 calendar_source: posteo
 person: Familie
 type: tasks
@@ -8,7 +8,7 @@ type: tasks
 
 # ✅ Aufgaben – Familie
 
-> Automatisch synchronisiert am 02.01.2027 um 18:00 Uhr
+> Automatisch synchronisiert am 02.01.2027 um 18:30 Uhr
 
 - [ ] Schuppen Mausfest machen – fällig: 15.05.2026 02:00
 - [ ] Mädels Hochbetten – fällig: 15.05.2026 02:00
