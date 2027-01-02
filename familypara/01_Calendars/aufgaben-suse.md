@@ -1,6 +1,6 @@
 ---
 tags: [tasks, suse]
-updated: 2027-01-02 20:00
+updated: 2027-01-02 20:30
 calendar_source: posteo
 person: Suse
 type: tasks
@@ -8,6 +8,6 @@ type: tasks
 
 # ✅ Aufgaben – Suse
 
-> Automatisch synchronisiert am 02.01.2027 um 20:00 Uhr
+> Automatisch synchronisiert am 02.01.2027 um 20:30 Uhr
 
 _Keine offenen Aufgaben._
